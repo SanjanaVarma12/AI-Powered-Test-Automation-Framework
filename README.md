@@ -1,12 +1,32 @@
-# Playwright Pytest Automation – DemoBlaze Login & Logout
+# AI-Powered Test Automation with Playwright MCP, GitHub Copilot & PyCharm IDE
 
-## 📌 Project Overview
+## Project Overview
 
-This project demonstrates web application automation using **Python, Playwright, Pytest, and the Page Object Model (POM) design pattern**.
+This project demonstrates AI-assisted end-to-end web application testing using **Playwright MCP, GitHub Copilot, Python, Pytest, and PyCharm IDE**.
 
-The automation framework validates the Login and Logout functionality of the DemoBlaze application.
+The objective is to leverage AI-powered development assistance and browser automation to simplify test creation, execution, and validation.
 
-The test automates the complete user authentication flow, including navigating to the application, logging in with valid credentials, verifying successful authentication, logging out, and verifying that the user is successfully logged out.
+The project follows the **Page Object Model (POM)** design pattern to maintain clean, reusable, scalable, and maintainable automation code.
+
+## Tech Stack
+
+- **Playwright MCP:** Interactive browser automation and UI validation.
+- **GitHub Copilot:** AI-assisted test script generation and coding support.
+- **PyCharm IDE:** Development environment for Python automation.
+- **Python:** Programming language.
+- **Pytest:** Test automation framework.
+- **Playwright:** Browser automation library.
+- **GitHub:** Source code management and project collaboration.
+
+## Project Objectives
+
+1. Explore AI-assisted test automation workflows.
+2. Generate automation scripts with GitHub Copilot.
+3. Interact with web applications using Playwright MCP.
+4. Implement the Page Object Model design pattern.
+5. Execute automated tests using Pytest.
+6. Validate application behavior through UI assertions.
+7. Execute tests in headed mode for visual verification.
 
 **Application URL:** https://www.demoblaze.com/index.html
 
@@ -138,7 +158,7 @@ pip --version
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone (https://github.com/SanjanaVarma12/AI-Powered-Test-Automation-Framework)
 ```
 
 Navigate to the project directory:
@@ -254,6 +274,31 @@ The test should validate the following checkpoints:
 
 **Expected outcome:** All assertions should pass successfully.
 
+## Key Learning Outcomes
+
+- AI-powered test case generation.
+- Playwright MCP integration.
+- GitHub Copilot-assisted automation development.
+- Python and Pytest framework implementation.
+- Page Object Model architecture.
+- Browser-based functional testing.
+- Automated UI assertions.
+- Headed browser execution.
+- GitHub project management.
+  
 ## 🔍 Key Automation Concepts Demonstrated
 
 This project demonstrates practical knowledge
+
+## Author
+
+**Sanjana Varma**
+
+QA Engineer | Software Test Engineer | Automation Testing
+
+**Focus Areas:** Manual Testing | Automation Testing | Playwright | Selenium | Python | Pytest | API Testing
+
+---
+
+⭐ This project is part of my continuous learning journey in AI-powered software testing and intelligent test automation.
+
