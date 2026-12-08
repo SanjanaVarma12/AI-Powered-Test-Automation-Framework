@@ -8,6 +8,12 @@ The objective is to leverage AI-powered development assistance and browser autom
 
 The project follows the **Page Object Model (POM)** design pattern to maintain clean, reusable, scalable, and maintainable automation code.
 
+## 🎥 Project Demo
+
+Watch the complete demonstration of AI-Powered Test Automation using Playwright MCP, GitHub Copilot, and PyCharm IDE.
+
+[▶️ Watch Project Demo](https://github.com/SanjanaVarma12/AI-Powered-Test-Automation-Framework/blob/main/Project.mp4)
+
 ## Tech Stack
 
 - **Playwright MCP:** Interactive browser automation and UI validation.
