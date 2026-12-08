@@ -12,7 +12,7 @@ The project follows the **Page Object Model (POM)** design pattern to maintain c
 
 Watch the complete demonstration of AI-Powered Test Automation using Playwright MCP, GitHub Copilot, and PyCharm IDE.
 
-[▶️ Watch Project Demo](https://github.com/SanjanaVarma12/AI-Powered-Test-Automation-Framework/blob/main/Project.mp4)
+https://github.com/user-attachments/assets/94f2abbb-ef37-44f3-8ac7-e61c824f9686
 
 ## Tech Stack
 
